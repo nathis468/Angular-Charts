@@ -1,0 +1,13 @@
+<h1 style="font-size: 50px; text-align: center; margin: 50px;">Angular Charts</h1>
+<div class="container"> 
+    <app-login-records></app-login-records>
+
+    <app-monthly-report></app-monthly-report>
+    
+    <div>
+        <input type="date" (change)="dateChange($event)">
+        <app-day-wise-bar-chart [selectedDate]="selectedDate"></app-day-wise-bar-chart>
+    </div>
+    
+    <app-map-chart></app-map-chart>
+</div>
